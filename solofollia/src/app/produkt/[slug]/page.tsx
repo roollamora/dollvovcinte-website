@@ -121,8 +121,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               </Disclosure>
               <Disclosure title="Herkunft">
                 <p>
-                  <strong className="font-medium text-ink">Hergestellt im {product.madeIn}.</strong> Entworfen von dollvovcinte, in
-                  kleinen Serien gefertigt und von Solofollia in die EU importiert.
+                  <span className="text-ink">Herkunftsland: {product.madeIn}</span>
+                  <br />
+                  Entworfen von dollvovcinte, in kleinen Serien gefertigt.
                 </p>
               </Disclosure>
               <Disclosure title="Versand & Rückgabe">

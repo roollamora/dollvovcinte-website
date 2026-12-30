@@ -33,7 +33,7 @@ Fibre names must use the Annex I names of Regulation (EU) 1007/2011, and the per
 ## Adding photos
 
 1. Copy the files to `public/images/products/` (product photos) or `public/images/editorial/` (site imagery).
-2. Products: add the file names to that product's `images` array in `products.ts`, e.g. `images: ["alborz-1.jpg", "alborz-2.jpg"]`. The first image is used in grids.
+2. Products: add the file names to that product's `images` array in `products.ts`, e.g. `images: ["arden-1.jpg", "arden-2.jpg"]`. The first image is used in grids.
 3. Hero and editorial: in `src/lib/images.ts`, set e.g. `hero: { src: "/images/editorial/hero.jpg", alt: "…" }`.
 
 Any slot left empty keeps the placeholder, so photos can be swapped in one at a time. Recommended: portrait 3:4, at least 1600 px on the long edge.

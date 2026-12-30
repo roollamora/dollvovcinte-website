@@ -16,7 +16,7 @@ export function SiteFooter() {
         <div className="md:col-span-2">
           <p className="font-serif text-xl tracking-[var(--tracking-wordmark)]">SOLOFOLLIA</p>
           <p className="mt-4 max-w-sm text-ash">
-            Kleidung von dollvovcinte (DVCT), entworfen und gefertigt im Iran. Versand aus Deutschland in die Europäische Union.
+            Kleidung von dollvovcinte (DVCT). Ruhige Formen und ausgesuchte Materialien, in kleinen Serien gefertigt. Versand innerhalb der Europäischen Union.
           </p>
         </div>
         <nav aria-label="Kollektion">
@@ -46,7 +46,7 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto flex max-w-[1600px] flex-col gap-2 border-t border-rule px-5 py-6 text-xs text-ash md:flex-row md:justify-between md:px-10">
         <p>© {new Date().getFullYear()} Solofollia. Alle Preise inkl. MwSt.</p>
-        <p>Hergestellt im Iran · Versand innerhalb der EU</p>
+        <p>Versand innerhalb der EU</p>
       </div>
     </footer>
   );

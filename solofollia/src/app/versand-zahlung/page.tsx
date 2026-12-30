@@ -30,11 +30,8 @@ export default function VersandPage() {
       <p>{shippingCountries.join(", ")}.</p>
       <h2>Zahlungsarten</h2>
       <p>[Angebotene Zahlungsarten – nach Auswahl des Zahlungsanbieters ergänzen. Derzeit ist ein Demo-Anbieter aktiv.]</p>
-      <h2>Herkunft der Ware</h2>
-      <p>
-        Alle Stücke von dollvovcinte werden im Iran entworfen und hergestellt und von Solofollia verzollt in die EU eingeführt. Für
-        Sie fallen keine zusätzlichen Zölle oder Einfuhrabgaben an. [Zu bestätigen.]
-      </p>
+      <h2>Zölle und Abgaben</h2>
+      <p>Für Lieferungen innerhalb der EU fallen für Sie keine zusätzlichen Zölle oder Einfuhrabgaben an. [Zu bestätigen.]</p>
 
       <h2 id="groessen" className="scroll-mt-28">
         Größentabelle

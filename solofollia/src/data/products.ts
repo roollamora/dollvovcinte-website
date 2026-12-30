@@ -3,7 +3,7 @@
  *
  * Replace the entries below with the real collection. Prices are gross amounts
  * in euro cents, including 19 % German VAT. `images` lists files placed in
- * `public/images/products/` (e.g. "alborz-1.jpg"); while it is empty, a neutral
+ * `public/images/products/` (e.g. "arden-1.jpg"); while it is empty, a neutral
  * placeholder is rendered instead.
  *
  * Fibre names must follow Regulation (EU) No 1007/2011 (Annex I) and the
@@ -78,8 +78,8 @@ const CARE_COTTON_LINEN = [
 
 export const products: Product[] = [
   {
-    slug: "mantel-alborz",
-    name: "Alborz",
+    slug: "mantel-arden",
+    name: "Arden",
     type: "Langer Mantel aus Schurwolle und Kaschmir",
     category: "maentel",
     silhouette: "coat",
@@ -93,7 +93,7 @@ export const products: Product[] = [
     ],
     care: CARE_WOOL,
     description:
-      "Ein ruhiger, knöchellanger Mantel mit tief angesetzten Schultern und verdeckter Knopfleiste. Das dichte Doubleface-Tuch wird in Teheran gewebt und von Hand eingefasst.",
+      "Ein ruhiger, knöchellanger Mantel mit tief angesetzten Schultern und verdeckter Knopfleiste. Das dichte Doubleface-Tuch wird von Hand eingefasst.",
     details: ["Verdeckte Knopfleiste", "Eingesetzte Seitentaschen", "Rückenschlitz", "Lockere Passform"],
     madeIn: "Iran",
     images: [],
@@ -101,8 +101,8 @@ export const products: Product[] = [
     addedAt: "2026-11-20",
   },
   {
-    slug: "kleid-shirin",
-    name: "Shirin",
+    slug: "kleid-selma",
+    name: "Selma",
     type: "Säulenkleid aus Seidencrêpe",
     category: "kleider",
     silhouette: "dress",
@@ -120,8 +120,8 @@ export const products: Product[] = [
     addedAt: "2026-11-18",
   },
   {
-    slug: "hemd-tabriz",
-    name: "Tabriz",
+    slug: "hemd-oskar",
+    name: "Oskar",
     type: "Weites Hemd aus Baumwollpopeline",
     category: "hemden-blusen",
     silhouette: "shirt",
@@ -138,8 +138,8 @@ export const products: Product[] = [
     addedAt: "2026-10-02",
   },
   {
-    slug: "hose-kavir",
-    name: "Kavir",
+    slug: "hose-ines",
+    name: "Ines",
     type: "Bundfaltenhose aus Wollgabardine",
     category: "hosen",
     silhouette: "trousers",
@@ -150,15 +150,15 @@ export const products: Product[] = [
     composition: [{ fibres: [{ name: "Schurwolle", percent: 100 }] }],
     care: CARE_WOOL,
     description:
-      "Hoch geschnittene Hose mit doppelten Bundfalten und weitem, geradem Bein. Benannt nach der großen Salzwüste, in deren Farbton sie gefärbt ist.",
+      "Hoch geschnittene Hose mit doppelten Bundfalten und weitem, geradem Bein. Stückgefärbt in einem warmen, hellen Sandton.",
     details: ["Hoher Bund", "Doppelte Bundfalten", "Gerades, weites Bein", "Paspeltaschen hinten"],
     madeIn: "Iran",
     images: [],
     addedAt: "2026-09-15",
   },
   {
-    slug: "pullover-zagros",
-    name: "Zagros",
+    slug: "pullover-margot",
+    name: "Margot",
     type: "Rundhalspullover aus Kaschmir",
     category: "strick",
     silhouette: "knit",
@@ -173,7 +173,7 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     description:
-      "Locker gestrickter Pullover aus mongolischem Kaschmir, in einer kleinen Strickerei in Mashhad gefertigt. Weich, leicht und ohne sichtbare Nähte an den Schultern.",
+      "Locker gestrickter Pullover aus mongolischem Kaschmir, in einer kleinen Strickerei gefertigt. Weich, leicht und ohne sichtbare Nähte an den Schultern.",
     details: ["Rundhalsausschnitt", "Fully-fashioned gestrickt", "Gerippte Bündchen", "Entspannte Passform"],
     madeIn: "Iran",
     images: [],
@@ -181,8 +181,8 @@ export const products: Product[] = [
     addedAt: "2026-11-25",
   },
   {
-    slug: "rock-golestan",
-    name: "Golestan",
+    slug: "rock-lena",
+    name: "Lena",
     type: "Midirock aus Leinen und Seide",
     category: "roecke",
     silhouette: "skirt",
@@ -199,8 +199,8 @@ export const products: Product[] = [
     addedAt: "2026-08-28",
   },
   {
-    slug: "bluse-yazd",
-    name: "Yazd",
+    slug: "bluse-clara",
+    name: "Clara",
     type: "Bluse aus Seidenhabotai",
     category: "hemden-blusen",
     silhouette: "shirt",
@@ -211,15 +211,15 @@ export const products: Product[] = [
     composition: [{ fibres: [{ name: "Seide", percent: 100 }] }],
     care: CARE_SILK,
     description:
-      "Fließende Bluse mit tiefem V und gebundenem Kragen. Die Farbe erinnert an die Lehmmauern der Wüstenstadt Yazd.",
+      "Fließende Bluse mit tiefem V und gebundenem Kragen. Ein warmer Tabakton, der zu Ecru und Schwarz gleichermaßen passt.",
     details: ["Bindekragen", "Verdeckte Knopfleiste", "Lange Ärmel mit Manschetten", "Lockere Passform"],
     madeIn: "Iran",
     images: [],
     addedAt: "2026-10-20",
   },
   {
-    slug: "mantel-dena",
-    name: "Dena",
+    slug: "mantel-vera",
+    name: "Vera",
     type: "Kurzer Mantel aus Wollbouclé",
     category: "maentel",
     silhouette: "coat",
@@ -239,8 +239,8 @@ export const products: Product[] = [
     addedAt: "2026-09-30",
   },
   {
-    slug: "strickjacke-sahand",
-    name: "Sahand",
+    slug: "strickjacke-elio",
+    name: "Elio",
     type: "Strickjacke aus Merinowolle",
     category: "strick",
     silhouette: "knit",
@@ -262,8 +262,8 @@ export const products: Product[] = [
     addedAt: "2026-10-11",
   },
   {
-    slug: "kleid-laleh",
-    name: "Laleh",
+    slug: "kleid-nora",
+    name: "Nora",
     type: "Hemdblusenkleid aus Baumwolle und Seide",
     category: "kleider",
     silhouette: "dress",
@@ -280,8 +280,8 @@ export const products: Product[] = [
     addedAt: "2026-09-05",
   },
   {
-    slug: "hose-kashan",
-    name: "Kashan",
+    slug: "hose-ada",
+    name: "Ada",
     type: "Weite Hose aus Leinen",
     category: "hosen",
     silhouette: "trousers",
@@ -298,8 +298,8 @@ export const products: Product[] = [
     addedAt: "2026-07-14",
   },
   {
-    slug: "rock-anahita",
-    name: "Anahita",
+    slug: "rock-mila",
+    name: "Mila",
     type: "Wickelrock aus Wollkrepp",
     category: "roecke",
     silhouette: "skirt",

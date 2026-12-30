@@ -6,8 +6,8 @@ import { siteImages } from "@/lib/images";
 
 export default function HomePage() {
   const featured = [...products].sort((a, b) => b.addedAt.localeCompare(a.addedAt)).slice(0, 4);
-  const coat = getProduct("mantel-alborz")!;
-  const dress = getProduct("kleid-shirin")!;
+  const coat = getProduct("mantel-arden")!;
+  const dress = getProduct("kleid-selma")!;
 
   return (
     <>
@@ -29,8 +29,8 @@ export default function HomePage() {
               <em className="font-normal">langsam gemacht.</em>
             </h1>
             <p className="mt-8 max-w-md text-[0.9375rem] leading-relaxed text-ash">
-              Die neue Kollektion von dollvovcinte: Schurwolle, Seide und Leinen, in kleinen Ateliers in Teheran und Mashhad
-              zugeschnitten und genäht.
+              Die neue Kollektion von dollvovcinte: Schurwolle, Seide und Leinen, in kleinen Serien zugeschnitten und von Hand
+              fertiggestellt.
             </p>
             <div className="mt-10">
               <Link href="/shop" className="btn btn-primary">
@@ -82,24 +82,24 @@ export default function HomePage() {
       <section id="atelier" aria-labelledby="atelier-title" className="mx-auto mt-32 max-w-[1600px] scroll-mt-28 px-5 md:mt-44 md:px-10">
         <div className="grid items-center gap-10 border-t border-rule pt-16 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="label text-clay">Hergestellt im Iran</p>
+            <p className="label text-clay">Handwerk</p>
             <h2 id="atelier-title" className="display mt-6 text-4xl md:text-5xl">
               Das Atelier
             </h2>
             <div className="mt-8 max-w-md space-y-5 text-[0.9375rem] leading-relaxed text-ash">
               <p>
-                dollvovcinte — kurz DVCT — entsteht zwischen Teheran und Mashhad. Jedes Stück wird in kleinen Serien entworfen,
-                zugeschnitten und von Hand fertiggestellt.
+                dollvovcinte — kurz DVCT — steht für ruhige Formen und ehrliche Materialien. Jedes Stück wird in kleinen Serien
+                entworfen, zugeschnitten und von Hand fertiggestellt.
               </p>
               <p>
-                Wir arbeiten mit wenigen, ausgesuchten Materialien und mit Werkstätten, die wir persönlich kennen. Solofollia
-                bringt diese Kleidung nach Europa.
+                Wir arbeiten mit wenigen, ausgesuchten Materialien und mit Werkstätten, die wir persönlich kennen. Solofollia ist
+                das Zuhause der Marke in Europa.
               </p>
             </div>
           </div>
           <SitePicture
             image={siteImages.atelier}
-            fallbackLabel="Atelier in Teheran"
+            fallbackLabel="Atelier"
             tone="#b8a88c"
             sizes="(min-width: 768px) 50vw, 100vw"
             className="aspect-[4/3] md:col-span-6 md:col-start-7"

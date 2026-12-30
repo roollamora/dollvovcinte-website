@@ -12,7 +12,7 @@ import { SiteHeader } from "@/components/site-header";
 
 export const metadata: Metadata = {
   title: { default: "Solofollia — dollvovcinte", template: "%s — Solofollia" },
-  description: "Kleidung von dollvovcinte (DVCT), entworfen und gefertigt im Iran. Online-Boutique mit Versand in die EU.",
+  description: "Kleidung von dollvovcinte (DVCT): ruhige Formen, ausgesuchte Materialien. Online-Boutique mit Versand in die EU.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

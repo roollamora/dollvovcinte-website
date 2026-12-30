@@ -57,7 +57,7 @@ export function SitePicture({ image, fallbackLabel, tone = "#d9cdb8", sizes = "1
       {image ? (
         <Image src={image.src} alt={image.alt} fill sizes={sizes} priority={priority} className="object-cover" />
       ) : (
-        <ArchPlaceholder tone={tone} label={fallbackLabel} />
+        <DrapePlaceholder tone={tone} label={fallbackLabel} />
       )}
     </div>
   );
@@ -147,23 +147,22 @@ function GarmentPlaceholder({ silhouette, hex, view, label }: { silhouette: Silh
   );
 }
 
-function ArchPlaceholder({ tone, label }: { tone: string; label: string }) {
+function DrapePlaceholder({ tone, label }: { tone: string; label: string }) {
   const t = tones(tone);
+  const folds = [150, 230, 290, 340, 420, 470];
   return (
-    <div className="absolute inset-0" style={{ background: t.background }} role="img" aria-label={`Platzhalter: ${label}`}>
+    <div
+      className="absolute inset-0"
+      style={{ background: `radial-gradient(ellipse at 50% 35%, rgba(255,255,255,0.32), rgba(255,255,255,0) 65%), ${t.background}` }}
+      role="img"
+      aria-label={`Platzhalter: ${label}`}
+    >
       <svg viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden="true">
-        <defs>
-          <radialGradient id="arch-light" cx="50%" cy="40%" r="60%">
-            <stop offset="0%" stopColor="#fff" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#fff" stopOpacity="0" />
-          </radialGradient>
-        </defs>
-        <rect width="600" height="800" fill="url(#arch-light)" />
-        {/* pointed Persian arch (iwan), drawn as a thin outline */}
-        <g fill="none" stroke={t.stroke} strokeWidth="0.8">
-          <path d="M180 760 L180 360 Q180 250 300 170 Q420 250 420 360 L420 760" />
-          <path d="M210 760 L210 370 Q210 280 300 214 Q390 280 390 370 L390 760" opacity="0.6" />
-          <path d="M120 760 L480 760" />
+        {/* soft vertical folds of hanging fabric */}
+        <g fill="none" stroke={t.stroke} strokeWidth="0.7" opacity="0.55">
+          {folds.map((x, i) => (
+            <path key={x} d={`M${x} 0 C ${x + (i % 2 ? 18 : -14)} 260, ${x + (i % 2 ? -10 : 16)} 520, ${x + (i % 2 ? 24 : -20)} 800`} />
+          ))}
         </g>
       </svg>
     </div>
