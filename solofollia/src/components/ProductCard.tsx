@@ -2,12 +2,11 @@ import Link from "next/link";
 import { categoryLabel, type Product } from "@/data/products";
 import { formatPrice } from "@/lib/money";
 import { Visual } from "./Visual";
-import { ArchOutline } from "./Ornament";
 
 export function ProductCard({ product, priority }: { product: Product; priority?: boolean }) {
   return (
     <article className="group relative">
-      <div className="relative aspect-[3/4] bg-ivory-deep">
+      <div className="relative aspect-[3/4] bg-cream-deep">
         <Visual
           src={product.photos[0]}
           alt={product.name}
@@ -15,17 +14,16 @@ export function ProductCard({ product, priority }: { product: Product; priority?
           silhouette={product.category}
           priority={priority}
           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 45vw, 90vw"
-          className="arch absolute inset-0"
+          className="absolute inset-0"
         />
-        <ArchOutline className="text-ivory/60 transition-opacity duration-700 group-hover:opacity-100 md:opacity-0" inset={10} />
         {product.isNew && (
-          <span className="eyebrow absolute top-[38%] left-0 bg-ivory px-3 py-1 text-[0.625rem] text-pomegranate">Neu</span>
+          <span className="eyebrow absolute top-3 left-3 bg-cream px-2.5 py-1 text-[0.625rem] text-ink">Neu</span>
         )}
       </div>
       <div className="mt-4 flex items-start justify-between gap-4">
         <div>
-          <p className="text-[0.75rem] tracking-[0.14em] text-muted uppercase">{categoryLabel(product.category)}</p>
-          <h3 className="mt-1 font-serif text-[1.4rem] leading-tight">
+          <p className="text-[0.6875rem] tracking-[0.14em] text-muted uppercase">{categoryLabel(product.category)}</p>
+          <h3 className="mt-1 font-serif text-[1.35rem] leading-tight">
             <Link href={`/produkt/${product.slug}`} className="after:absolute after:inset-0">
               {product.name}
             </Link>

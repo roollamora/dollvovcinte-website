@@ -5,7 +5,6 @@ import { useCart } from "@/lib/cart";
 import { formatPrice } from "@/lib/money";
 import { FREE_SHIPPING_DE_CENTS } from "@/lib/shipping";
 import { Visual } from "@/components/Visual";
-import { Divider } from "@/components/Ornament";
 import { OrderSummary } from "@/components/OrderSummary";
 
 export default function CartPage() {
@@ -15,7 +14,7 @@ export default function CartPage() {
     <div className="mx-auto max-w-6xl px-5 py-12 md:py-16">
       <header className="text-center">
         <h1 className="text-5xl md:text-6xl">Warenkorb</h1>
-        <Divider className="mx-auto mt-6 w-40 text-saffron" />
+        <hr className="mx-auto mt-6 w-16 border-ink/25" />
       </header>
 
       {!ready ? (
@@ -43,7 +42,7 @@ export default function CartPage() {
                       tone={l.product.colour.hex}
                       silhouette={l.product.category}
                       sizes="120px"
-                      className="arch absolute inset-0"
+                      className="absolute inset-0"
                     />
                   </div>
                   <div className="flex flex-col justify-between gap-3 sm:flex-row">
@@ -90,7 +89,7 @@ export default function CartPage() {
             </ul>
           </section>
 
-          <aside aria-labelledby="summary-title" className="h-fit bg-ivory-deep p-6 lg:sticky lg:top-36">
+          <aside aria-labelledby="summary-title" className="h-fit bg-cream-deep p-6 lg:sticky lg:top-36">
             <h2 id="summary-title" className="mb-5 text-3xl">
               Übersicht
             </h2>

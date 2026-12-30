@@ -38,12 +38,12 @@ export function AddToCart({ product }: { product: Product }) {
             return (
               <label
                 key={s}
-                className={`relative flex h-12 min-w-12 items-center justify-center border px-3 text-sm transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-pomegranate ${
+                className={`relative flex h-12 min-w-12 items-center justify-center border px-3 text-sm transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-burgundy ${
                   soldOut
                     ? "cursor-not-allowed border-line text-muted/70 line-through"
                     : checked
-                      ? "cursor-pointer border-ink bg-ink text-ivory"
-                      : "cursor-pointer border-sand-deep hover:border-ink"
+                      ? "cursor-pointer border-ink bg-ink text-cream"
+                      : "cursor-pointer border-stone-deep hover:border-ink"
                 }`}
               >
                 <input
@@ -66,7 +66,7 @@ export function AddToCart({ product }: { product: Product }) {
           })}
         </div>
         {error && (
-          <p id="size-error" role="alert" className="mt-3 text-sm text-pomegranate">
+          <p id="size-error" role="alert" className="mt-3 text-sm text-burgundy">
             Bitte wählen Sie eine Größe.
           </p>
         )}

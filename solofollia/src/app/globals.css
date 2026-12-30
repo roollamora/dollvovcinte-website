@@ -1,44 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #f6f0e4;
-  --color-ivory-deep: #efe6d4;
-  --color-sand: #e6d8bd;
-  --color-sand-deep: #cdb791;
-  --color-ink: #2b211a;
-  --color-muted: #63554a;
-  --color-saffron: #c08a2e;
-  --color-saffron-ink: #835a12;
-  --color-pomegranate: #7e2630;
-  --color-pomegranate-deep: #5f1b24;
-  --color-teal: #1d4547;
-  --color-teal-deep: #142f31;
-  --color-line: #d6c7ab;
+  --color-cream: #f3efe8;
+  --color-cream-deep: #eae4da;
+  --color-stone: #e2dbcf;
+  --color-stone-deep: #b9b0a4;
+  --color-ink: #262422;
+  --color-muted: #6a645d;
+  --color-chocolate: #4a3328;
+  --color-chocolate-deep: #3a2820;
+  --color-olive: #5d6140;
+  --color-burgundy: #6b2433;
+  --color-burgundy-deep: #521a27;
+  --color-line: #dcd5ca;
 
   --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-alegreya-sans), "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Helvetica Neue", "Segoe UI", system-ui, sans-serif;
 
   --ease-slow: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
 @layer base {
   html {
-    background: var(--color-ivory);
+    background: var(--color-cream);
     color: var(--color-ink);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
   body {
     font-family: var(--font-sans);
-    font-size: 1.0625rem;
-    line-height: 1.65;
+    font-size: 0.9375rem;
+    line-height: 1.7;
   }
   ::selection {
-    background: var(--color-sand-deep);
+    background: var(--color-stone-deep);
     color: var(--color-ink);
   }
   :focus-visible {
-    outline: 2px solid var(--color-pomegranate);
+    outline: 2px solid var(--color-burgundy);
     outline-offset: 3px;
     border-radius: 2px;
   }
@@ -46,18 +45,18 @@
   h2,
   h3 {
     font-family: var(--font-serif);
-    font-weight: 500;
-    letter-spacing: -0.005em;
-    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
   }
 }
 
 @layer components {
   .eyebrow {
     font-family: var(--font-sans);
-    font-size: 0.75rem;
+    font-size: 0.6875rem;
     font-weight: 500;
-    letter-spacing: 0.22em;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
   }
 
@@ -68,9 +67,9 @@
     gap: 0.6rem;
     min-height: 3rem;
     padding: 0.75rem 1.75rem;
-    font-size: 0.8125rem;
+    font-size: 0.75rem;
     font-weight: 500;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
     border: 1px solid var(--color-ink);
     transition:
@@ -80,18 +79,18 @@
   }
   .btn-primary {
     background: var(--color-ink);
-    color: var(--color-ivory);
+    color: var(--color-cream);
   }
   .btn-primary:hover {
-    background: var(--color-pomegranate-deep);
-    border-color: var(--color-pomegranate-deep);
+    background: var(--color-chocolate);
+    border-color: var(--color-chocolate);
   }
   .btn-ghost {
     color: var(--color-ink);
   }
   .btn-ghost:hover {
     background: var(--color-ink);
-    color: var(--color-ivory);
+    color: var(--color-cream);
   }
   .btn:disabled {
     opacity: 0.45;
@@ -114,13 +113,13 @@
     width: 100%;
     min-height: 3rem;
     padding: 0.65rem 0.9rem;
-    background: #fffdf8;
-    border: 1px solid var(--color-sand-deep);
+    background: #faf8f4;
+    border: 1px solid var(--color-stone-deep);
     color: var(--color-ink);
     border-radius: 0;
   }
   .field:focus-visible {
-    outline: 2px solid var(--color-pomegranate);
+    outline: 2px solid var(--color-burgundy);
     outline-offset: 0;
   }
   .label {
@@ -131,13 +130,6 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--color-muted);
-  }
-
-  .arch {
-    clip-path: url(#arch-pointed);
-  }
-  .arch-round {
-    border-radius: 999px 999px 0 0;
   }
 
   .prose-legal h2 {
@@ -164,7 +156,7 @@
     text-underline-offset: 3px;
   }
   .placeholder-mark {
-    background: #f3e2b8;
+    background: var(--color-stone);
     padding: 0 0.25rem;
   }
 }
@@ -194,9 +186,6 @@
   .group:hover .slow-zoom {
     transform: scale(1.035);
   }
-  .drift {
-    animation: drift 60s linear infinite alternate;
-  }
 }
 
 @keyframes fade-in {
@@ -207,14 +196,5 @@
   to {
     opacity: 1;
     transform: none;
-  }
-}
-
-@keyframes drift {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(-40px, -20px, 0);
   }
 }

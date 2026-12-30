@@ -52,7 +52,7 @@ export const siteImages = {
     "Zwei Models auf einem Holzsteg am Fluss: links ein grauer, kurzer Wollpullover mit schwarzer weiter Hose, rechts ein cremefarbenes Wolloberteil mit hohem Kragen und passender Hose",
     "55% 25%",
   ),
-  atelier: photo(
+  material: photo(
     "skirtMotion",
     "Olivgrüner Plisseerock aus Seide in Bewegung, kombiniert mit einer braunen Kurzjacke aus Wolle, auf einem Steg am Fluss",
     "40% 35%",

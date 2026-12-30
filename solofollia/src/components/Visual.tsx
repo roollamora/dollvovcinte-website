@@ -1,6 +1,5 @@
 import Image from "next/image";
 import type { Category } from "@/data/products";
-import { GirihPattern } from "./Ornament";
 
 export type Silhouette = Category | "pattern";
 
@@ -24,13 +23,13 @@ interface VisualProps {
 
 /**
  * Einzige Bildkomponente der Seite. Zeigt ein echtes Foto, sobald `src` gesetzt ist,
- * sonst eine gestaltete Platzhalterfläche (Farbe + Girih-Raster + Linienzeichnung).
+ * sonst eine ruhige Platzhalterfläche (Tonverlauf + Linienzeichnung).
  * Der Elterncontainer bestimmt Größe/Seitenverhältnis (position: relative wird gesetzt).
  */
 export function Visual({
   src,
   alt,
-  tone = "#d8c6a3",
+  tone = "#e2dbcf",
   silhouette = "pattern",
   variant = "front",
   sizes = "(min-width: 1024px) 33vw, 100vw",
@@ -49,8 +48,8 @@ export function Visual({
     );
   }
 
-  const dark = isDark(tone);
-  const lineColor = dark ? "rgba(246,240,228,0.78)" : "rgba(43,33,26,0.62)";
+  const base = mix(tone, "#f3efe8", 0.55);
+  const lineColor = isDark(base) ? "rgba(243,239,232,0.72)" : "rgba(38,36,34,0.42)";
 
   return (
     <div
@@ -58,11 +57,10 @@ export function Visual({
       aria-label={`${alt} (Platzhalter, Foto folgt)`}
       className={box}
       style={{
-        background: `radial-gradient(120% 90% at 50% 30%, ${shade(tone, 0.12)} 0%, ${tone} 55%, ${shade(tone, -0.14)} 100%)`,
+        background: `linear-gradient(180deg, ${shade(base, 0.12)} 0%, ${base} 70%, ${shade(base, -0.04)} 100%)`,
       }}
     >
       <div className="slow-zoom absolute inset-0" style={{ color: lineColor }}>
-        <GirihPattern className="opacity-[0.22]" scale={variant === "detail" ? 34 : 64} />
         {silhouette !== "pattern" && (
           <svg
             viewBox={variant === "detail" ? "60 30 80 100" : "0 0 200 260"}
@@ -130,9 +128,9 @@ const SILHOUETTES: Record<Category, React.ReactNode> = {
   ),
   accessoires: (
     <>
-      <path d="M100 30 180 130 100 230 20 130Z" />
-      <path d="M100 52 162 130 100 208 38 130Z" />
-      <path d="M100 112 106 124 118 130 106 136 100 148 94 136 82 130 94 124Z" />
+      <path d="M40 50H160V210H40Z" />
+      <path d="M52 62H148V198H52Z" />
+      <path d="M40 210 34 236M58 210 54 238M76 210 74 236M124 210 126 236M142 210 146 238M160 210 166 236" />
     </>
   ),
 };
@@ -149,6 +147,12 @@ function isDark(hex: string): boolean {
     return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
   });
   return 0.2126 * r + 0.7152 * g + 0.0722 * b < 0.28;
+}
+
+function mix(hex: string, with_: string, amount: number): string {
+  const a = hexToRgb(hex);
+  const b = hexToRgb(with_);
+  return `#${a.map((c, i) => Math.round(c + (b[i] - c) * amount).toString(16).padStart(2, "0")).join("")}`;
 }
 
 function shade(hex: string, amount: number): string {

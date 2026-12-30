@@ -6,7 +6,6 @@ import { formatPrice } from "@/lib/money";
 import { Gallery } from "@/components/Gallery";
 import { AddToCart } from "@/components/AddToCart";
 import { ProductCard } from "@/components/ProductCard";
-import { Divider, Star } from "@/components/Ornament";
 
 type Params = Promise<{ slug: string }>;
 
@@ -54,11 +53,9 @@ export default async function ProductPage({ params }: { params: Params }) {
         </div>
 
         <div className="min-w-0 lg:sticky lg:top-36 lg:self-start">
-          <p className="eyebrow flex items-center gap-2 text-saffron-ink">
-            <Star size={11} /> dollvovcinte
-          </p>
+          <p className="eyebrow text-muted">dollvovcinte</p>
           <h1 className="mt-3 text-5xl md:text-6xl">{product.name}</h1>
-          <p className="mt-4 font-serif text-xl text-muted italic">{product.tagline}</p>
+          <p className="mt-4 max-w-md text-muted">{product.tagline}</p>
 
           <div className="mt-6">
             <p className="text-2xl">{formatPrice(product.priceCents)}</p>
@@ -79,13 +76,7 @@ export default async function ProductPage({ params }: { params: Params }) {
             <AddToCart product={product} />
           </div>
 
-          <p className="mt-6 flex items-center justify-center gap-3 border-y border-line py-3 text-sm tracking-[0.12em] uppercase">
-            <Star size={12} className="text-saffron" />
-            Hergestellt im {product.madeIn}
-            <Star size={12} className="text-saffron" />
-          </p>
-
-          <div className="mt-6 divide-y divide-line border-b border-line">
+          <div className="mt-10 divide-y divide-line border-b border-line">
             <Accordion title="Beschreibung" open>
               <p>{product.description}</p>
               <ul className="mt-3 list-disc space-y-1 pl-5">
@@ -97,7 +88,7 @@ export default async function ProductPage({ params }: { params: Params }) {
             </Accordion>
 
             <Accordion title="Handwerk">
-              <p className="font-serif text-lg italic">{product.craft}</p>
+              <p>{product.craft}</p>
             </Accordion>
 
             <Accordion title="Material & Pflege">
@@ -122,9 +113,8 @@ export default async function ProductPage({ params }: { params: Params }) {
             </Accordion>
 
             <Accordion title="Herkunft">
-              <p>
-                Entworfen und hergestellt im {product.madeIn}. Importiert und vertrieben in der EU durch Solofollia.
-              </p>
+              <p>Herkunftsland: {product.madeIn}</p>
+              <p className="mt-1">Import und Vertrieb in der EU: Solofollia.</p>
             </Accordion>
 
             <Accordion title="Produktsicherheit">
@@ -182,7 +172,7 @@ export default async function ProductPage({ params }: { params: Params }) {
         <h2 id="more-title" className="text-center text-4xl">
           Das könnte Ihnen auch gefallen
         </h2>
-        <Divider className="mx-auto mt-6 w-40 text-saffron" />
+        <hr className="mx-auto mt-6 w-16 border-ink/25" />
         <ul className="mt-12 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
           {more.map((p) => (
             <li key={p.slug}>
@@ -198,7 +188,7 @@ export default async function ProductPage({ params }: { params: Params }) {
 function Accordion({ title, children, open, id }: { title: string; children: React.ReactNode; open?: boolean; id?: string }) {
   return (
     <details className="group scroll-mt-40" open={open} id={id}>
-      <summary className="flex cursor-pointer list-none items-center justify-between py-4 font-serif text-xl [&::-webkit-details-marker]:hidden">
+      <summary className="flex cursor-pointer list-none items-center justify-between py-4 text-[0.75rem] font-medium tracking-[0.16em] uppercase [&::-webkit-details-marker]:hidden">
         {title}
         <span aria-hidden="true" className="font-sans text-lg transition-transform duration-500 group-open:rotate-45">
           +

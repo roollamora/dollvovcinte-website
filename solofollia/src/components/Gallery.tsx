@@ -3,7 +3,6 @@
 import { useState } from "react";
 import type { Product } from "@/data/products";
 import { Visual } from "./Visual";
-import { ArchOutline } from "./Ornament";
 
 const PLACEHOLDER_VIEWS = [
   { variant: "front" as const, label: "Vorderansicht" },
@@ -36,7 +35,7 @@ export function Gallery({ product }: { product: Product }) {
             tabIndex={i === index ? 0 : -1}
             onClick={() => setIndex(i)}
             className={`relative aspect-[3/4] w-16 shrink-0 transition-opacity duration-500 md:w-20 ${
-              i === index ? "opacity-100 ring-1 ring-ink ring-offset-2 ring-offset-ivory" : "opacity-60 hover:opacity-100"
+              i === index ? "opacity-100 ring-1 ring-ink ring-offset-2 ring-offset-cream" : "opacity-60 hover:opacity-100"
             }`}
           >
             <span className="sr-only">{s.label}</span>
@@ -55,9 +54,8 @@ export function Gallery({ product }: { product: Product }) {
           priority
           showNote
           sizes="(min-width: 1024px) 50vw, 100vw"
-          className="arch fade-in absolute inset-0"
+          className="fade-in absolute inset-0"
         />
-        <ArchOutline className="text-ivory/60" inset={16} />
       </div>
     </div>
   );

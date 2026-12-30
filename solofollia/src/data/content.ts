@@ -11,32 +11,31 @@ export const brand = {
 };
 
 export const hero = {
-  eyebrow: `${brand.label} · ${brand.season}`,
-  title: "Entworfen und gefertigt im Iran.",
-  titleAccent: "Getragen in Europa.",
-  text: "Kleidung aus Seide, Wolle und Leinen – geschnitten in Teheran, von Hand vollendet und in kleinen Stückzahlen gefertigt.",
+  eyebrow: brand.label,
+  title: brand.season,
+  text: "Seide, Wolle und Leinen in klaren, ruhigen Schnitten. Wenige Stücke, sorgfältig verarbeitet und gemacht, um lange getragen zu werden.",
 };
 
-export const atelier = {
-  eyebrow: "Atelier & Handwerk",
-  title: "Langsam gemacht. Für lange getragen.",
+export const material = {
+  eyebrow: "Material & Handwerk",
+  title: "Schnitt, Stoff, Verarbeitung.",
   intro:
-    "Jedes Stück von dollvovcinte beginnt mit einem Stoff und einer Hand, die weiß, was er kann. Im Atelier entstehen Schnitte, Muster und Prototypen; gefertigt wird mit Werkstätten, die über Generationen mit Seide, Wolle und Leinen arbeiten.",
+    "Jedes Stück von dollvovcinte beginnt mit dem Stoff. Die Schnitte werden so lange angepasst, bis sie ruhig fallen; verarbeitet wird mit einer Sorgfalt, die man erst beim Tragen bemerkt.",
   pillars: [
     {
-      numeral: "۱",
+      numeral: "01",
       title: "Der Schnitt",
-      text: "Klare, ruhige Linien – entworfen im eigenen Atelier und an echten Körpern angepasst, nicht an Tabellen.",
+      text: "Klare, ruhige Linien, an echten Körpern angepasst statt an Tabellen. Proportionen, die sich über Jahre nicht abnutzen.",
     },
     {
-      numeral: "۲",
+      numeral: "02",
       title: "Der Stoff",
       text: "Seide, Wolle, Kaschmir und Leinen. Jede Faserzusammensetzung wird geprüft und vollständig angegeben.",
     },
     {
-      numeral: "۳",
-      title: "Die Hand",
-      text: "Rollierte Säume, gekettelte Nähte, Stickereien: was eine Maschine nicht kann, bleibt Handarbeit.",
+      numeral: "03",
+      title: "Die Verarbeitung",
+      text: "Rollierte Säume, gekettelte Nähte, saubere Innenverarbeitung: Details, die ein Stück lange in Form halten.",
     },
   ],
 };

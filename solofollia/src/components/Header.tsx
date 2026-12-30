@@ -5,13 +5,12 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useCart } from "@/lib/cart";
 import { brand } from "@/data/content";
-import { Star } from "./Ornament";
 
 const nav = [
   { href: "/shop", label: "Kollektion" },
   { href: "/shop?kategorie=maentel", label: "Mäntel" },
   { href: "/shop?kategorie=kleider", label: "Kleider" },
-  { href: "/#atelier", label: "Atelier" },
+  { href: "/#material", label: "Material" },
 ];
 
 export function Header() {
@@ -29,10 +28,10 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/70 bg-ivory/92 backdrop-blur-sm">
-      <div className="bg-teal text-ivory">
-        <p className="mx-auto max-w-7xl px-5 py-2 text-center text-[0.75rem] tracking-[0.14em]">
-          Entworfen &amp; gefertigt im Iran · Versand aus Deutschland · Kostenfreier Versand in DE ab 300 €
+    <header className="sticky top-0 z-40 border-b border-line/70 bg-cream/92 backdrop-blur-sm">
+      <div className="bg-chocolate text-cream">
+        <p className="mx-auto max-w-7xl px-5 py-2 text-center text-[0.6875rem] tracking-[0.16em] uppercase">
+          Versand aus Deutschland · Kostenfreier Versand in DE ab 300 €
         </p>
       </div>
       <div className="mx-auto grid max-w-7xl grid-cols-[1fr_auto_1fr] items-center px-5 py-4 md:py-5">
@@ -50,7 +49,7 @@ export function Header() {
             </svg>
           </button>
           <nav aria-label="Hauptnavigation" className="hidden md:block">
-            <ul className="flex gap-7 text-[0.8125rem] tracking-[0.14em] uppercase">
+            <ul className="flex gap-7 text-[0.75rem] tracking-[0.14em] uppercase">
               {nav.map((n) => (
                 <li key={n.href}>
                   <Link href={n.href} className="link-underline pb-0.5">
@@ -63,23 +62,19 @@ export function Header() {
         </div>
 
         <Link href="/" className="flex flex-col items-center text-center" aria-label={`${brand.shop} – Startseite`}>
-          <span className="font-serif text-[1.75rem] leading-none tracking-[0.06em] md:text-[2.1rem]">{brand.shop}</span>
-          <span className="mt-1 flex items-center gap-2 text-[0.625rem] tracking-[0.32em] text-muted uppercase">
-            <Star size={9} className="text-saffron" />
-            {brand.label}
-            <Star size={9} className="text-saffron" />
-          </span>
+          <span className="font-serif text-[1.75rem] leading-none font-light tracking-[0.08em] md:text-[2.1rem]">{brand.shop}</span>
+          <span className="mt-1.5 text-[0.625rem] tracking-[0.32em] text-muted uppercase">{brand.label}</span>
         </Link>
 
         <div className="flex justify-end">
-          <Link href="/warenkorb" className="flex items-center gap-2 text-[0.8125rem] tracking-[0.14em] uppercase">
+          <Link href="/warenkorb" className="flex items-center gap-2 text-[0.75rem] tracking-[0.14em] uppercase">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true">
               <path d="M4 7h12l-1 11H5L4 7Z" />
               <path d="M7.5 7V5.5a2.5 2.5 0 0 1 5 0V7" />
             </svg>
             <span className="hidden sm:inline">Warenkorb</span>
             <span
-              className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-ink px-1.5 text-[0.7rem] text-ivory"
+              className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-ink px-1.5 text-[0.7rem] text-cream"
               aria-label={`${ready ? count : 0} Artikel im Warenkorb`}
             >
               {ready ? count : 0}
@@ -92,12 +87,12 @@ export function Header() {
         id="mobile-nav"
         aria-label="Mobile Navigation"
         hidden={!open}
-        className="border-t border-line bg-ivory px-5 pb-6 md:hidden"
+        className="border-t border-line bg-cream px-5 pb-6 md:hidden"
       >
         <ul className="flex flex-col divide-y divide-line">
           {nav.map((n) => (
             <li key={n.href}>
-              <Link href={n.href} className="block py-4 font-serif text-2xl">
+              <Link href={n.href} className="block py-4 font-serif text-2xl font-light">
                 {n.label}
               </Link>
             </li>

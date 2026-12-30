@@ -4,7 +4,6 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useMemo } from "react";
 import { categories, products, type Product } from "@/data/products";
 import { ProductCard } from "@/components/ProductCard";
-import { Divider } from "@/components/Ornament";
 
 const SIZES = ["XS", "S", "M", "L", "XL", "One Size"];
 
@@ -107,8 +106,8 @@ export function ShopView() {
             return (
               <label
                 key={s}
-                className={`relative flex h-10 min-w-10 cursor-pointer items-center justify-center border px-2 text-sm transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-pomegranate ${
-                  checked ? "border-ink bg-ink text-ivory" : "border-sand-deep hover:border-ink"
+                className={`relative flex h-10 min-w-10 cursor-pointer items-center justify-center border px-2 text-sm transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-burgundy ${
+                  checked ? "border-ink bg-ink text-cream" : "border-stone-deep hover:border-ink"
                 }`}
               >
                 <input type="checkbox" className="sr-only" checked={checked} onChange={() => toggle("groesse", s)} />
@@ -126,7 +125,7 @@ export function ShopView() {
               <label className="flex cursor-pointer items-center gap-3">
                 <input
                   type="checkbox"
-                  className="h-4 w-4 accent-pomegranate"
+                  className="h-4 w-4 accent-burgundy"
                   checked={selected.farbe.includes(name)}
                   onChange={() => toggle("farbe", name)}
                 />
@@ -152,7 +151,7 @@ export function ShopView() {
                 <input
                   type="radio"
                   name="preis"
-                  className="h-4 w-4 accent-pomegranate"
+                  className="h-4 w-4 accent-burgundy"
                   checked={selected.preis === r.id}
                   onChange={() => update("preis", r.id)}
                 />
@@ -173,9 +172,9 @@ export function ShopView() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-12 md:py-16">
       <header className="text-center">
-        <p className="eyebrow text-saffron-ink">dollvovcinte · Herbst / Winter 2026</p>
+        <p className="eyebrow text-muted">dollvovcinte · Herbst / Winter 2026</p>
         <h1 className="mt-4 text-5xl md:text-6xl">{heading}</h1>
-        <Divider className="mx-auto mt-6 w-40 text-saffron" />
+        <hr className="mx-auto mt-6 w-16 border-ink/25" />
       </header>
 
       <div className="mt-12 grid gap-10 lg:grid-cols-[15rem_1fr]">
@@ -252,7 +251,7 @@ function CheckboxGroup({
             <label className="flex cursor-pointer items-center gap-3">
               <input
                 type="checkbox"
-                className="h-4 w-4 accent-pomegranate"
+                className="h-4 w-4 accent-burgundy"
                 checked={selected.includes(o.value)}
                 onChange={() => onToggle(o.value)}
               />

@@ -8,7 +8,6 @@ import { formatPrice, vatShare } from "@/lib/money";
 import { countries, optionsForCountry, shippingCost } from "@/lib/shipping";
 import { getPaymentProvider, type PaymentMethodId } from "@/lib/payment";
 import { OrderSummary } from "@/components/OrderSummary";
-import { Star } from "@/components/Ornament";
 import { LAST_ORDER_KEY } from "@/lib/order";
 
 const STEPS = ["Adresse", "Versand", "Zahlung", "Prüfen & bestellen"] as const;
@@ -166,7 +165,7 @@ export function Checkout() {
         aria-describedby={errors[k] ? `${k}-error` : undefined}
       />
       {errors[k] && (
-        <p id={`${k}-error`} className="mt-1 text-sm text-pomegranate">
+        <p id={`${k}-error`} className="mt-1 text-sm text-burgundy">
           {errors[k]}
         </p>
       )}
@@ -237,15 +236,15 @@ export function Checkout() {
                   return (
                     <label
                       key={o.id}
-                      className={`flex cursor-pointer items-center justify-between gap-4 border p-4 transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-pomegranate ${
-                        shipping?.id === o.id ? "border-ink bg-ivory-deep" : "border-sand-deep"
+                      className={`flex cursor-pointer items-center justify-between gap-4 border p-4 transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-burgundy ${
+                        shipping?.id === o.id ? "border-ink bg-cream-deep" : "border-stone-deep"
                       }`}
                     >
                       <span className="flex items-center gap-3">
                         <input
                           type="radio"
                           name="shipping"
-                          className="h-4 w-4 accent-pomegranate"
+                          className="h-4 w-4 accent-burgundy"
                           checked={shipping?.id === o.id}
                           onChange={() => setShippingId(o.id)}
                         />
@@ -266,8 +265,7 @@ export function Checkout() {
 
         {step === 2 && (
           <form onSubmit={next} className="mt-8 space-y-6">
-            <p className="flex items-center gap-2 bg-sand/60 p-3 text-sm">
-              <Star size={12} className="text-saffron-ink" />
+            <p className="bg-stone/60 p-3 text-sm">
               Demo-Modus: {provider.name}. Es werden keine Zahlungsdaten erhoben.
             </p>
             <fieldset>
@@ -276,14 +274,14 @@ export function Checkout() {
                 {provider.methods.map((m) => (
                   <label
                     key={m.id}
-                    className={`flex cursor-pointer items-center gap-3 border p-4 transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-pomegranate ${
-                      method === m.id ? "border-ink bg-ivory-deep" : "border-sand-deep"
+                    className={`flex cursor-pointer items-center gap-3 border p-4 transition-colors duration-500 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-burgundy ${
+                      method === m.id ? "border-ink bg-cream-deep" : "border-stone-deep"
                     }`}
                   >
                     <input
                       type="radio"
                       name="payment"
-                      className="h-4 w-4 accent-pomegranate"
+                      className="h-4 w-4 accent-burgundy"
                       checked={method === m.id}
                       onChange={() => setMethod(m.id)}
                     />
@@ -341,12 +339,12 @@ export function Checkout() {
               </ul>
             </div>
 
-            <div className="space-y-2 bg-ivory-deep p-5">
+            <div className="space-y-2 bg-cream-deep p-5">
               <label htmlFor="accept-terms" className="flex cursor-pointer items-start gap-3">
                 <input
                   id="accept-terms"
                   type="checkbox"
-                  className="mt-1 h-4 w-4 shrink-0 accent-pomegranate"
+                  className="mt-1 h-4 w-4 shrink-0 accent-burgundy"
                   checked={acceptTerms}
                   onChange={(e) => {
                     setAcceptTerms(e.target.checked);
@@ -372,7 +370,7 @@ export function Checkout() {
                 </span>
               </label>
               {termsError && (
-                <p id="terms-error" role="alert" className="pl-7 text-sm text-pomegranate">
+                <p id="terms-error" role="alert" className="pl-7 text-sm text-burgundy">
                   Bitte bestätigen Sie die AGB, um fortzufahren.
                 </p>
               )}
@@ -389,7 +387,7 @@ export function Checkout() {
             </div>
 
             {payError && (
-              <p role="alert" className="text-pomegranate">
+              <p role="alert" className="text-burgundy">
                 {payError}
               </p>
             )}
@@ -406,7 +404,7 @@ export function Checkout() {
         )}
       </div>
 
-      <aside aria-labelledby="checkout-summary" className="h-fit bg-ivory-deep p-6 lg:sticky lg:top-36">
+      <aside aria-labelledby="checkout-summary" className="h-fit bg-cream-deep p-6 lg:sticky lg:top-36">
         <h2 id="checkout-summary" className="mb-5 text-3xl">
           Ihre Bestellung
         </h2>
