@@ -25,7 +25,7 @@ export default async function ShopPage({ searchParams }: Props) {
           </h1>
         </div>
         <p className="max-w-sm text-sm leading-relaxed text-muted md:col-span-4">
-          Jedes Stück von dollvovcinte wird im Iran entworfen und in kleinen Auflagen gefertigt.
+          Jedes Stück von dollvovcinte wird in kleinen Auflagen gefertigt.
         </p>
       </header>
 

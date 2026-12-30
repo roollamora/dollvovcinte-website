@@ -16,9 +16,9 @@ export function Footer() {
           <div className="md:col-span-6">
             <p className="eyebrow text-paper/70">Solofollia</p>
             <p className="display mt-5 text-5xl md:text-7xl">
-              Mode aus Teheran,
+              Stille Formen,
               <br />
-              <em className="text-saffron">getragen in Europa.</em>
+              <em className="text-saffron">getragen mit Haltung.</em>
             </p>
           </div>
           <div className="md:col-span-3">

@@ -77,10 +77,7 @@ export default async function ProductPage({ params }: Props) {
                 <AddToCart product={product} />
               </div>
 
-              <p className="mt-6 flex items-center gap-3 border-y border-line py-4 text-sm">
-                <span className="eyebrow bg-oxblood px-2 py-1 text-[0.625rem] text-paper">Herkunft</span>
-                <strong className="font-medium">{ORIGIN}</strong>
-              </p>
+              <p className="mt-6 border-y border-line py-4 text-sm">{ORIGIN}</p>
 
               <div className="mt-2 divide-y divide-line border-b border-line">
                 <Section title="Beschreibung" open>

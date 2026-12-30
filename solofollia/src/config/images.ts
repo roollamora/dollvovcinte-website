@@ -24,17 +24,17 @@ export const editorialImages = {
     motif: "coat",
   },
   journalOne: {
-    alt: "Atelier in Teheran: Stoffbahnen auf dem Zuschneidetisch",
+    alt: "Atelier: Stoffbahnen auf dem Zuschneidetisch",
     tone: "#c7852b",
     motif: "pattern",
   },
   journalTwo: {
-    alt: "Detail einer Handstickerei aus Isfahan",
+    alt: "Detail einer Handstickerei",
     tone: "#2f4a3a",
     motif: "kaftan",
   },
   campaignWide: {
-    alt: "Kampagnenmotiv: Mantel Zagros in Ochsenblut",
+    alt: "Kampagnenmotiv: Mantel Horizont in Ochsenblut",
     tone: "#1b1a1f",
     motif: "dress",
   },

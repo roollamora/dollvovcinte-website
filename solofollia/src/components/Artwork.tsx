@@ -73,7 +73,7 @@ export function Artwork({
         {view === "detail" ? (
           <DetailMotif ink={ink} />
         ) : motif === "pattern" ? (
-          <Arches ink={ink} />
+          <Abstract ink={ink} />
         ) : (
           <g transform={view === "back" ? "translate(300 0) scale(-1 1)" : undefined}>
             <path d={SILHOUETTES[motif]} fill={`rgb(${ink} / 0.1)`} stroke={`rgb(${ink} / 0.45)`} strokeWidth="0.75" />
@@ -97,15 +97,12 @@ export function Artwork({
   );
 }
 
-function Arches({ ink }: { ink: string }) {
+function Abstract({ ink }: { ink: string }) {
   return (
     <g fill="none" stroke={`rgb(${ink} / 0.4)`} strokeWidth="0.75">
-      {[0, 1, 2].map((i) => (
-        <path key={i} d={`M${60 + i * 60} 360 V170 a30 34 0 0 1 60 0 V360`} />
-      ))}
-      <path d="M40 360 H260" />
-      <circle cx="150" cy="95" r="28" />
-      <circle cx="150" cy="95" r="18" />
+      <rect x="70" y="70" width="160" height="260" />
+      <path d="M70 200 H230 M150 70 V330" />
+      <circle cx="150" cy="200" r="56" />
     </g>
   );
 }

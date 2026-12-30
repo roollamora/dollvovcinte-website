@@ -47,7 +47,6 @@ export function CartView() {
                       <p className="mt-2 text-sm text-muted">
                         Größe {l.size} · {l.product.colour.name} · {formatPrice(l.product.price)}
                       </p>
-                      <p className="mt-1 text-xs text-muted">Hergestellt im Iran</p>
                     </div>
                     <div className="flex items-center gap-6 md:flex-col md:items-end md:justify-between">
                       <p className="tabular-nums">{formatPrice(l.lineTotal)}</p>

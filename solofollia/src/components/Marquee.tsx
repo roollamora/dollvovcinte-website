@@ -1,4 +1,4 @@
-const WORDS = ["Entworfen in Teheran", "Gefertigt im Iran", "Kleine Auflagen", "Geliefert nach Europa"];
+const WORDS = ["Zeitlose Formen", "Handwerk", "Kleine Auflagen", "Geliefert in ganz Europa"];
 
 export function Marquee() {
   const row = (

@@ -7,7 +7,7 @@
  * (EU Textile Regulation 1007/2011) — never estimate them.
  *
  * Photos: put files into `public/images/products/` and set `src` on each image
- * (e.g. `src: "/images/products/mantel-zagros-1.jpg"`). Images without `src`
+ * (e.g. `src: "/images/products/mantel-horizont-1.jpg"`). Images without `src`
  * render the neutral SVG placeholder. See README → "Produkte & Fotos ersetzen".
  */
 
@@ -42,7 +42,7 @@ export type Motif =
   | "kaftan";
 
 export type ProductImage = {
-  /** Path under /public, e.g. "/images/products/mantel-zagros-1.jpg". */
+  /** Path under /public, e.g. "/images/products/mantel-horizont-1.jpg". */
   src?: string;
   alt: string;
   view: "front" | "back" | "detail";
@@ -89,7 +89,7 @@ export const CATEGORIES: { id: Category; label: string }[] = [
 
 export const SIZES: Size[] = ["XS", "S", "M", "L", "XL"];
 
-export const ORIGIN = "Hergestellt im Iran";
+export const ORIGIN = "Herkunftsland: Iran";
 export const LABEL = "dollvovcinte";
 export const LABEL_SHORT = "DVCT";
 
@@ -98,8 +98,8 @@ const allSizes = (soldOut: Size[] = []) =>
 
 /**
  * Placeholder image set. Once photos exist, replace a call such as
- * `images("Mantel Zagros")` with an explicit list:
- *   [{ src: "/images/products/mantel-zagros-1.jpg", alt: "…", view: "front" }, …]
+ * `images("Mantel Horizont")` with an explicit list:
+ *   [{ src: "/images/products/mantel-horizont-1.jpg", alt: "…", view: "front" }, …]
  */
 const images = (name: string, hasBack = true): ProductImage[] => [
   { alt: `${name}, Vorderansicht`, view: "front" },
@@ -109,11 +109,11 @@ const images = (name: string, hasBack = true): ProductImage[] => [
 
 export const products: Product[] = [
   {
-    slug: "mantel-zagros",
-    name: "Mantel Zagros",
+    slug: "mantel-horizont",
+    name: "Mantel Horizont",
     tagline: "Langer Wickelmantel aus doppelt gewebter Wolle",
     description:
-      "Ein Mantel wie eine Gebirgskette: klare Schulter, tiefe Wickelfront, ein Gürtel aus demselben Tuch. In Teheran zugeschnitten und von Hand fertig genäht.",
+      "Klare Schulter, tiefe Wickelfront, ein Gürtel aus demselben Tuch. Zugeschnitten und von Hand fertig genäht.",
     category: "maentel-jacken",
     price: 129000,
     colour: { name: "Ochsenblut", hex: "#5a1a20" },
@@ -130,17 +130,17 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "coat",
-    images: images("Mantel Zagros"),
+    images: images("Mantel Horizont"),
     details: ["Wickelform mit Bindegürtel", "Handgenähte Revers", "Länge ca. 118 cm (Gr. M)"],
     sku: "DVCT-FW26-001",
     isNew: true,
   },
   {
-    slug: "kleid-shirin",
-    name: "Kleid Shirin",
+    slug: "kleid-lumen",
+    name: "Kleid Lumen",
     tagline: "Bodenlanges Säulenkleid aus Seidensatin",
     description:
-      "Benannt nach der Heldin aus Nezamis Epos. Schräg geschnittener Seidensatin, der fließt wie Wasser, mit einem schmalen Kragen und verdeckter Knopfleiste im Rücken.",
+      "Schräg geschnittener Seidensatin, der fließt wie Wasser, mit einem schmalen Kragen und verdeckter Knopfleiste im Rücken.",
     category: "kleider",
     price: 98000,
     colour: { name: "Safran", hex: "#c7852b" },
@@ -154,17 +154,17 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "dress",
-    images: images("Kleid Shirin"),
+    images: images("Kleid Lumen"),
     details: ["Schrägschnitt", "Verdeckte Knopfleiste", "Länge ca. 142 cm (Gr. M)"],
     sku: "DVCT-FW26-002",
     isNew: true,
   },
   {
-    slug: "hemd-tabriz",
-    name: "Hemd Tabriz",
+    slug: "hemd-linea",
+    name: "Hemd Linea",
     tagline: "Übergroßes Hemd aus Baumwollpopeline",
     description:
-      "Ein weites Hemd mit tief angesetzter Schulter und Perlmuttknöpfen. Die Teilungsnähte im Rücken zitieren das Raster eines Tabriz-Teppichs.",
+      "Ein weites Hemd mit tief angesetzter Schulter und Perlmuttknöpfen. Die Teilungsnähte im Rücken zeichnen ein ruhiges, grafisches Raster.",
     category: "hemden-blusen",
     price: 34000,
     colour: { name: "Ecru", hex: "#e9e0cc" },
@@ -177,13 +177,13 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "shirt",
-    images: images("Hemd Tabriz"),
+    images: images("Hemd Linea"),
     details: ["Perlmuttknöpfe", "Überschnittene Schulter", "Kentkragen"],
     sku: "DVCT-FW26-003",
   },
   {
-    slug: "hose-kaveh",
-    name: "Hose Kaveh",
+    slug: "hose-passage",
+    name: "Hose Passage",
     tagline: "Weite Bundfaltenhose mit hohem Bund",
     description:
       "Zwei tiefe Bundfalten, ein Bund, der in der Taille sitzt, und ein Bein, das beim Gehen nachschwingt. Aus einem dichten Wollgabardine.",
@@ -208,16 +208,16 @@ export const products: Product[] = [
       "Bügeln bei mittlerer Temperatur",
     ],
     motif: "trousers",
-    images: images("Hose Kaveh"),
+    images: images("Hose Passage"),
     details: ["Zwei Bundfalten", "Seitliche Eingrifftaschen", "Innenbeinlänge ca. 82 cm"],
     sku: "DVCT-FW26-004",
   },
   {
-    slug: "pullover-alborz",
-    name: "Pullover Alborz",
+    slug: "pullover-relief",
+    name: "Pullover Relief",
     tagline: "Rippstrick mit Stehkragen aus Wolle und Kaschmir",
     description:
-      "Ein schwerer, ruhiger Pullover im breiten Rippenmuster. Der hohe Kragen lässt sich falten oder stehen lassen — wie Schnee auf dem Alborz.",
+      "Ein schwerer, ruhiger Pullover im breiten Rippenmuster. Der hohe Kragen lässt sich falten oder stehen lassen.",
     category: "strick",
     price: 69000,
     colour: { name: "Kamel", hex: "#a57c52" },
@@ -239,17 +239,17 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "knit",
-    images: images("Pullover Alborz", false),
+    images: images("Pullover Relief", false),
     details: ["Breites Rippenmuster", "Stehkragen", "Gewicht ca. 640 g"],
     sku: "DVCT-FW26-005",
     isNew: true,
   },
   {
-    slug: "bluse-golnar",
-    name: "Bluse Golnar",
+    slug: "bluse-nocturne",
+    name: "Bluse Nocturne",
     tagline: "Seidenbluse mit Schleifenkragen",
     description:
-      "Golnar heißt Granatapfelblüte. Eine weiche Bluse aus Crêpe de Chine mit langen Bindebändern, die man schließt, offen trägt oder nach hinten wirft.",
+      "Eine weiche Bluse aus Crêpe de Chine mit langen Bindebändern, die man schließt, offen trägt oder nach hinten wirft.",
     category: "hemden-blusen",
     price: 56000,
     colour: { name: "Granatapfel", hex: "#8e1f2c" },
@@ -262,13 +262,13 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "shirt",
-    images: images("Bluse Golnar"),
+    images: images("Bluse Nocturne"),
     details: ["Schleifenkragen", "Bündchen mit Knopf", "Crêpe de Chine"],
     sku: "DVCT-FW26-006",
   },
   {
-    slug: "kleid-kashan",
-    name: "Kleid Kashan",
+    slug: "kleid-strom",
+    name: "Kleid Strom",
     tagline: "Midikleid aus gewaschenem Leinen",
     description:
       "Ein weites, ärmelloses Kleid aus schwerem Leinen in Indigo. Seitliche Schlitze, tiefe Taschen und ein Schnitt, der sich jedem Körper anpasst.",
@@ -284,16 +284,16 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "dress",
-    images: images("Kleid Kashan"),
+    images: images("Kleid Strom"),
     details: ["Garment-washed", "Seitliche Schlitze", "Länge ca. 120 cm (Gr. M)"],
     sku: "DVCT-FW26-007",
   },
   {
-    slug: "jacke-dena",
-    name: "Jacke Dena",
+    slug: "jacke-facette",
+    name: "Jacke Facette",
     tagline: "Gesteppte Jacke mit Stehkragen",
     description:
-      "Eine kurze, leichte Steppjacke mit Rautenmuster, inspiriert von den geometrischen Ziegeln persischer Kuppeln. Wendbar auf das schwarze Futter.",
+      "Eine kurze, leichte Steppjacke mit grafischem Rautenmuster. Wendbar auf das schwarze Futter.",
     category: "maentel-jacken",
     price: 89000,
     colour: { name: "Tinte", hex: "#1b1a1f" },
@@ -310,13 +310,13 @@ export const products: Product[] = [
       "Nicht bügeln",
     ],
     motif: "jacket",
-    images: images("Jacke Dena"),
+    images: images("Jacke Facette"),
     details: ["Rautensteppung", "Wendbar", "Druckknöpfe aus Messing"],
     sku: "DVCT-FW26-008",
   },
   {
-    slug: "rock-simin",
-    name: "Rock Simin",
+    slug: "rock-cadence",
+    name: "Rock Cadence",
     tagline: "Plissierter Midirock",
     description:
       "Hunderte feine Falten, die bei jedem Schritt aufgehen. Ein Rock mit elastischem Innenbund, der sich ebenso zur Strickjacke wie zum Mantel trägt.",
@@ -335,16 +335,16 @@ export const products: Product[] = [
       "Nicht im Trockner trocknen",
     ],
     motif: "skirt",
-    images: images("Rock Simin", false),
+    images: images("Rock Cadence", false),
     details: ["Sonnenplissee", "Elastischer Innenbund", "Länge ca. 84 cm"],
     sku: "DVCT-FW26-009",
   },
   {
-    slug: "kaftan-hafez",
-    name: "Kaftan Hafez",
-    tagline: "Bestickter Kaftan aus Leinen und Seide",
+    slug: "kleid-soiree",
+    name: "Kleid Soirée",
+    tagline: "Besticktes Abendkleid aus Leinen und Seide",
     description:
-      "Ein Gewand für lange Abende. Die Stickerei am Halsausschnitt wird in einem kleinen Atelier in Isfahan von Hand gefertigt — jedes Stück ist ein wenig anders.",
+      "Ein Kleid für lange Abende. Die Stickerei am Halsausschnitt wird von Hand gefertigt — jedes Stück ist ein wenig anders.",
     category: "kleider",
     price: 115000,
     colour: { name: "Zypresse", hex: "#2f4a3a" },
@@ -366,7 +366,7 @@ export const products: Product[] = [
       "Bügeln bei mittlerer Temperatur von links",
     ],
     motif: "kaftan",
-    images: images("Kaftan Hafez"),
+    images: images("Kleid Soirée"),
     details: ["Handstickerei", "Seitenschlitze", "Länge ca. 140 cm (Gr. M)"],
     sku: "DVCT-FW26-010",
     isNew: true,

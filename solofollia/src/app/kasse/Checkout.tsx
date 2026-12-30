@@ -364,7 +364,7 @@ export function Checkout() {
                     <span>
                       <span className="font-medium">{l.product.name}</span> — Größe {l.size}, {l.product.colour.name}, Menge {l.quantity}
                       <span className="block text-xs text-muted">
-                        {l.product.composition[0].fibres.map((f) => `${f.percent} % ${f.fibre}`).join(", ")} · Hergestellt im Iran
+                        {l.product.composition[0].fibres.map((f) => `${f.percent} % ${f.fibre}`).join(", ")}
                       </span>
                     </span>
                     <span className="tabular-nums">{formatPrice(l.lineTotal)}</span>

@@ -5,28 +5,28 @@ import { ProductCard } from "@/components/ProductCard";
 import { editorialImages as ed } from "@/config/images";
 import { CATEGORIES, products } from "@/data/products";
 
-const featured = ["mantel-zagros", "kleid-shirin", "bluse-golnar", "pullover-alborz", "kaftan-hafez", "hose-kaveh"].map(
+const featured = ["mantel-horizont", "kleid-lumen", "bluse-nocturne", "pullover-relief", "kleid-soiree", "hose-passage"].map(
   (slug) => products.find((p) => p.slug === slug)!,
 );
 
 const CHAPTERS = [
   {
     no: "01",
-    title: "Zagros",
+    title: "Struktur",
     kicker: "Über Schnitt und Schwere",
     image: ed.journalOne,
     text: [
-      "Die Kollektion beginnt im Gebirge. Schultern, die wie Grate verlaufen; Wolle, so dicht gewebt, dass sie den Wind bricht. Jeder Mantel wird in Teheran zugeschnitten und von Hand fertig genäht.",
-      "Die Farben stammen aus der Landschaft: Ochsenblut der Lehmmauern, Safran des späten Lichts, das tiefe Grün der Zypressen von Abarkuh.",
+      "Die Kollektion beginnt mit der Linie. Schultern, die wie Grate verlaufen; Wolle, so dicht gewebt, dass sie den Wind bricht. Jeder Mantel wird zugeschnitten und von Hand fertig genäht.",
+      "Die Farben stammen aus der Landschaft: Ochsenblut, das Gold des späten Lichts, das tiefe Grün alter Zypressen.",
     ],
   },
   {
     no: "02",
-    title: "Isfahan",
+    title: "Handwerk",
     kicker: "Über Hände und Geduld",
     image: ed.journalTwo,
     text: [
-      "In einem kleinen Atelier nahe dem Naqsch-e-Dschahan-Platz entsteht die Stickerei für den Kaftan Hafez. Ein Stück braucht mehrere Tage — und keines gleicht dem anderen.",
+      "In einem kleinen Atelier entsteht die Stickerei für das Kleid Soirée. Ein Stück braucht mehrere Tage — und keines gleicht dem anderen.",
       "Wir arbeiten in kleinen Auflagen. Was ausverkauft ist, kommt selten zurück.",
     ],
   },
@@ -59,7 +59,7 @@ export default function HomePage() {
             </h1>
             <div className="mt-8 grid gap-8 md:grid-cols-12 md:items-end">
               <p className="max-w-md text-base leading-relaxed text-paper/90 md:col-span-5">
-                Eine Kollektion über Gebirge, Handwerk und Farbe — entworfen und gefertigt im Iran, in kleinen Auflagen für Europa.
+                Eine Kollektion über Form, Handwerk und Farbe — in kleinen Auflagen gefertigt.
               </p>
               <div className="flex flex-wrap gap-3 md:col-span-7 md:justify-end">
                 <Link href="/shop" className="btn bg-paper text-ink hover:bg-saffron">
@@ -81,7 +81,7 @@ export default function HomePage() {
             Über das Label
           </h2>
           <p className="display text-[2.4rem] leading-[1.02] md:col-span-9 md:text-[4.6rem]" data-reveal>
-            <span className="italic text-oxblood">dollvovcinte</span> ist ein Modehaus aus Teheran. Jedes Stück wird dort entworfen,
+            <span className="italic text-oxblood">dollvovcinte</span> ist ein Modehaus mit eigener Handschrift. Jedes Stück wird von Hand entworfen,
             zugeschnitten und genäht — für Menschen, die Kleidung <span className="italic text-oxblood">lesen wie Literatur.</span>
           </p>
         </div>
@@ -115,7 +115,7 @@ export default function HomePage() {
               Farbe als <em>Erinnerung</em>.
             </p>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted">
-              Ochsenblut, Safran, Granatapfel, Zypresse. Eine Palette, die aus Lehm, Gewürzen und Gärten gelesen ist —
+              Ochsenblut, Safran, Granatapfel, Zypresse. Eine warme, ruhige Palette —
               gesetzt auf Wolle, Seide und Leinen.
             </p>
           </div>
@@ -195,7 +195,7 @@ export default function HomePage() {
           <blockquote className="display max-w-5xl text-[2.6rem] leading-[1] md:text-[5.5rem]">
             „Ein Mantel ist eine Architektur, <em className="text-saffron">die man bewohnt.</em>“
           </blockquote>
-          <figcaption className="eyebrow mt-8 text-paper/80">— Atelier dollvovcinte, Teheran</figcaption>
+          <figcaption className="eyebrow mt-8 text-paper/80">— Atelier dollvovcinte</figcaption>
         </figure>
       </section>
 
@@ -232,7 +232,7 @@ export default function HomePage() {
           {[
             ["Versand", "Versandkostenfrei innerhalb Deutschlands ab 300 €."],
             ["Widerruf", "14 Tage Widerrufsrecht ab Erhalt der Ware."],
-            ["Herkunft", "Entworfen und gefertigt im Iran, transparent gekennzeichnet."],
+            ["Handwerk", "In kleinen Auflagen gefertigt und sorgfältig verarbeitet."],
             ["Material", "Faserzusammensetzung nach EU-Verordnung 1007/2011."],
           ].map(([t, d]) => (
             <li key={t}>

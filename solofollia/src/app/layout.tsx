@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s — Solofollia",
   },
   description:
-    "Solofollia ist der europäische Onlineshop des Designerlabels dollvovcinte (DVCT): entworfen und gefertigt im Iran.",
+    "Solofollia ist der europäische Onlineshop des Designerlabels dollvovcinte (DVCT): Designermode in kleinen Auflagen.",
 };
 
 export const viewport: Viewport = {

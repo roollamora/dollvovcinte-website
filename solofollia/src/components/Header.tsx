@@ -30,7 +30,7 @@ export function Header() {
     <>
       <div className="on-dark bg-oxblood text-paper">
         <p className="eyebrow mx-auto max-w-[1600px] px-5 py-2 text-center text-[0.625rem] md:px-10">
-          Versandkostenfrei ab 300 € · Entworfen und gefertigt im Iran
+          Versandkostenfrei ab 300 € · Kollektion Herbst / Winter 2026
         </p>
       </div>
       <header className="sticky top-0 z-40 border-b border-line bg-cream/95 backdrop-blur supports-[backdrop-filter]:bg-cream/85">

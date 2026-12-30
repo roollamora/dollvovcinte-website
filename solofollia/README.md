@@ -32,8 +32,8 @@ Node.js 20 oder neuer.
 2. **Produktfotos:** Dateien nach `public/images/products/` kopieren und beim Produkt `images` explizit setzen:
    ```ts
    images: [
-     { src: "/images/products/mantel-zagros-1.jpg", alt: "Mantel Zagros in Ochsenblut, Vorderansicht", view: "front" },
-     { src: "/images/products/mantel-zagros-2.jpg", alt: "Mantel Zagros, Rückansicht", view: "back" },
+     { src: "/images/products/mantel-horizont-1.jpg", alt: "Mantel Horizont in Ochsenblut, Vorderansicht", view: "front" },
+     { src: "/images/products/mantel-horizont-2.jpg", alt: "Mantel Horizont, Rückansicht", view: "back" },
    ],
    ```
 3. **Redaktionelle Bilder:** Dateien nach `public/images/editorial/` kopieren und in `src/config/images.ts` `src` ergänzen.
