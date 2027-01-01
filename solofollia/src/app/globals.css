@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #141312;
+  --canvas-raised: #1c1b19;
+  --ivory: #f2ede4;
+  --ivory-dim: #c9c2b6;
+  --hairline: #2e2c29;
+  --brass: #c4b08a;
+  --focus: #d4c4a0;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-canvas-raised: var(--canvas-raised);
+  --color-ivory: var(--ivory);
+  --color-ivory-dim: var(--ivory-dim);
+  --color-hairline: var(--hairline);
+  --color-brass: var(--brass);
+  --font-sans: var(--font-ui);
+}
+
+html {
+  background: var(--canvas);
+  color: var(--ivory);
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ivory);
+  font-family: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--brass) 40%, transparent);
+  color: var(--ivory);
+}
+
+:focus-visible {
+  outline: 1px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 80;
+  background: var(--ivory);
+  color: var(--canvas);
+  padding: 0.5rem 0.85rem;
+  font-size: 0.8rem;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+.wordmark {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--ivory);
+}
+
+.nav-link {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  text-decoration: none;
+  transition: color 0.45s ease, opacity 0.45s ease;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  color: var(--brass);
+}
+
+.cinema {
+  filter: contrast(1.12) saturate(0.58) brightness(0.74);
+}
+
+.fade-in {
+  animation: fadeIn 0.9s ease both;
+}
+
+.fade-in-slow {
+  animation: fadeIn 1.4s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .fade-in-slow,
+  .nav-link {
+    animation: none;
+    transition: none;
+  }
+}
+
+.hairline {
+  border-color: var(--hairline);
+}
+
+.price {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
