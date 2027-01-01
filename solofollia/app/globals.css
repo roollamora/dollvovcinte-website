@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #e4e0d8;
+  --color-panel: #efebe4;
+  --color-photo: #d9d4cb;
+  --color-ink: #3d3a37;
+  --color-muted: #4f4b47;
+  --color-line: #d0cbc2;
+  --color-rose: #b08986;
+  --font-sans: var(--font-source), "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), "Newsreader", ui-serif, Georgia, serif;
+}
+
+html {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+::selection {
+  background: #d4c8c4;
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+.caption {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+.photo-frame {
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--color-photo);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 80;
+  background: var(--color-ink);
+  color: var(--color-canvas);
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
